@@ -1,6 +1,7 @@
 # Projet Réalité Virtuelle 
 
 **Nom Prénom :** Eldis YMERAJ
+
 **Numéro étudiant :** 22408331
 ---
 
@@ -14,11 +15,12 @@
 
 ### 2. Manipulation d'objets (Menu Droite)
 - Système de sélection d'objets avec le Laser.
-- Boutons pour modifier l'objet sélectionné :
+- Boutons :
   - **Rotation :** Faire tourner l'objet sur ses axes.
   - **Taille :** Agrandir ou rétrécir l'objet.
   - **Déplacement :** Ajuster la position (X, Y, Z).
   - **Suppression :** Bouton pour effacer l'objet sélectionné.
+  - **Couleurs :** Changer la couleur de l'objet, rouge/bleu.
 
 ### 3. Configuration Technique (Unity 6)
 - Configuration manuelle du **Ray Interactor** (Main Droite) 
