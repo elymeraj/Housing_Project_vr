@@ -1,0 +1,27 @@
+# Projet Réalité Virtuelle 
+
+**Nom Prénom :** Eldis YMERAJ
+**Numéro étudiant :** 22408331
+---
+
+## Travail réalisée
+
+### 1. Création d'objets (Menu Gauche)
+- Mise en place d'un menu pour faire apparaître des objets.
+- Ajout de primitives (Cube, Sphère).
+- Ajout de modèles 3D importés (Canapé).
+- Activation de la **gravité** (Rigidbody) pour que les objets tombent au sol
+
+### 2. Manipulation d'objets (Menu Droite)
+- Système de sélection d'objets avec le Laser.
+- Boutons pour modifier l'objet sélectionné :
+  - **Rotation :** Faire tourner l'objet sur ses axes.
+  - **Taille :** Agrandir ou rétrécir l'objet.
+  - **Déplacement :** Ajuster la position (X, Y, Z).
+  - **Suppression :** Bouton pour effacer l'objet sélectionné.
+
+### 3. Configuration Technique (Unity 6)
+- Configuration manuelle du **Ray Interactor** (Main Droite) 
+- **Gâchette (Trigger/T)** : Pour attraper/sélectionner les objets.
+- **Grip (G)** : Pour cliquer sur les boutons du menu tout en tenant un objet.
+- Configuration des Canvas en mode VR pour qu'ils fonctionnent avec les manettes et non la souris
