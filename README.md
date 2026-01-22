@@ -27,3 +27,11 @@
 - **Gâchette (Trigger/T)** : Pour attraper/sélectionner les objets.
 - **Grip (G)** : Pour cliquer sur les boutons du menu tout en tenant un objet.
 - Configuration des Canvas en mode VR pour qu'ils fonctionnent avec les manettes et non la souris
+
+## Note sur la taille du projet
+
+J'ai retiré les dossiers temporaires (Library, Logs, Temp...) car le projet fait **2.4 Go** et dépasse la limite de 100 Mo depot sur ecampus car normalement Unity va recréer ces fichiers automatiquement quand le projet est lancé
+
+ **Lien de secours :**
+Si jamais la version GitHub ne s'ouvre pas, j'ai mis le projet complet sur WeTransfer ici :
+[...]
