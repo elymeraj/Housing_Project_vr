@@ -1,6 +1,6 @@
 # Projet Réalité Virtuelle 
 
-**Nom Prénom :** Eldis YMERAJ
+**Nom :** Eldis YMERAJ
 
 **Numéro étudiant :** 22408331
 ---
