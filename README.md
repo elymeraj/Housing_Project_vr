@@ -23,15 +23,14 @@
   - **Couleurs :** Changer la couleur de l'objet, rouge/bleu.
 
 ### 3. Configuration Technique (Unity 6)
-- Configuration manuelle du **Ray Interactor** (Main Droite) 
-- **Gâchette (Trigger/T)** : Pour attraper/sélectionner les objets.
-- **Grip (G)** : Pour cliquer sur les boutons du menu tout en tenant un objet.
-- Configuration des Canvas en mode VR pour qu'ils fonctionnent avec les manettes et non la souris
+- Configuration manuelle du **Ray Interactor** (Main Droite).
+- **Gâchette (Trigger/T)** : Utilisé pour cliquer sur les boutons et interagir avec les menus (UI).
+- **Grip (G)** : Utilisé pour attraper (Grab) les objets 3D et les déplacer dans l'espace.
+- Configuration des Canvas en mode VR (`Tracked Device Graphic Raycaster`) pour qu'ils fonctionnent avec les manettes et non la souris.
 
-## Note sur la taille du projet
+### Note sur la taille du projet
 
 J'ai retiré les dossiers temporaires (Library, Logs, Temp...) car le projet fait **2.4 Go** et dépasse la limite de 100 Mo depot sur ecampus car normalement Unity va recréer ces fichiers automatiquement quand le projet est lancé
 
- **Lien de secours :**
-Si jamais la version GitHub ne s'ouvre pas, j'ai mis le projet complet sur WeTransfer ici :
-[...]
+### Lien Github
+[https://github.com/elymeraj/Housing_Project_vr]
