@@ -32,7 +32,7 @@
 
 J'ai retiré les dossiers temporaires (Library, Logs, Temp...) car le projet fait **2.4 Go** et dépasse la limite de 100 Mo depot sur ecampus car normalement Unity va recréer ces fichiers automatiquement quand le projet est lancé
 
-**ANCEMENT :**
+**LANCEMENT :**
 Comme les fichiers temporaires ont été effacés, Unity va ouvrir une **scène vide** ("Untitled") par défaut.
 **Pour voir le projet, vous devez aller dans le dossier `Assets > Scenes` et ouvrir la scène.**
 
